@@ -6,7 +6,13 @@
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+ 
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+
   
   <title>Frontend Mentor | Bento grid</title>
 
@@ -15,129 +21,144 @@
     /* .attribution { font-size: 11px; text-align: center; }
     .attribution a { color: hsl(228, 45%, 44%); } */
 
+    :root {
+      --purple-100: hsl(254, 88%, 90%);
+      --purple-500: hsl(256, 67%, 59%);
+      --yellow-100: hsl(31, 66%, 93%);
+      --yellow-500: hsl(39, 100%, 71%);
+      --black: hsl(0, 0%, 7%);
+      --white: hsl(0, 0%, 100%);
+    }
+
     body{
        font-family: 'DM-Sans', sans-serif;
        background-color: hsl(0, 0%, 100%);
        color: hsl(0, 0%, 7%);
        font-size: 18px ;
+      
     }
 
     .card{
-      border-radius: 1.2rem;
+      border-radius: 20px;
       padding: 2rem;
-      border: solid rgb(172, 32, 32);   
+      height: 100%;
     }
 
-    .Create-post{
-      background-color:hsl(31, 66%, 93%); ;
+
+
+    .bg-purple{
+      background-color: var(--purple-500) ;
+      color: white;
+    }
+    .bg-purple-light{
+      background-color:var(--purple-100);
     }
 
-    .five-stars{
-      background-color: hsl(256, 67%, 59%);;
+    .bg-yellow{
+       background-color: var(--yellow-500);
     }
 
-    .schedule-post{
-      background-color: hsl(254, 88%, 90%);;
+    .bg-yellow-light{
+      background-color: var(--yellow-100);
     }
 
-    .multiple-platforms{
-      background-color: hsl(0, 0%, 100%);;
+    h1,h2 {
+      font-weight: 500;
     }
 
-    .schedule{
-      background-color: hsl(39, 100%, 71%);;
-    }
-
-    .content{
-      background-color: hsl(39, 100%, 71%);
-    }
-
-    .growth{
-      background-color: hsl(0, 0%, 100%);
-
-    }
-
-    .followers{
-        background-color: hsl(256, 67%, 59%);
-    }
     
+
+
 
   </style> 
 </head>
 <body>
-  <main>
-    <div class="container">
+  <div class="container py-5">
 
-      <!--create and schedule-->
-    <div class="card ">
-      <div class="Create-post ;">
-          <h1>Create and schedule content quicker.</h1>
-          <img src="images/illustration-create-post.webp" alt="image">
+    <div class="row">
+         <!--create-post-->
+      <div class="col-md-2">
+        <div class="card bg-yellow-light">
+           <h1>Create and schedule content <span>quicker.</span></h1>
+            <img src="images/illustration-create-post.webp" alt="image" class="card-img-center">
+        </div>
+      </div>
+
+      <!--five-stars-->
+      <div class="col-md-8">
+
+        <div class="card bg-purple text-center">
+            <h1>Social Media 10x Faster with AI</h1>
+          <img src="images/illustration-five-stars.webp" alt="illustration-five-stars">
+          <p>Over 4,000 5-star reviews</p>
+        </div>
+      </div>
+
+      <!--schedule-post-->
+      <div class="col-md-2">
+
+        <div class="card bg-purple-light">
+           <h1>Schedule to social media.</h1>
+          <img src="images/illustration-schedule-posts.webp" alt="schedule-post" >
+          <p>Optimize post timings to publish content at the perfect time for your audience.</p>
+        </div>
+      </div>
+
+    </div>
+
+     <!--multiple-platforms-->
+
+    <div class="row">
+        <div class="col-md-4">
+        <div class="card ">
+          <img src="images/illustration-multiple-platforms.webp" alt="illustration-multiple-platforms">
+            <h1>Manage multiple accounts and platforms.</h1>
+        </div>
+      </div>
+
+      <!--schedule-->
+      <div class="col-md-4">
+        <div class="card bg-yellow">
+          <h1>Maintain a consistent posting schedule.</h1>
+           <img src="images/illustration-consistent-schedule.webp" alt="schedule">
+        </div>
       </div>
     </div>
 
-    <div class="card ">
-      <div class="five-stars">
-        <h1>Social Media 10x Faster with AI</h1>
-        <img src="images/illustration-five-stars.webp" alt="illustration-five-stars">
-        <p>Over 4,000 5-star reviews</p>
-      </div>
-    </div>
+       
 
-    <div class="card">
-      <div class="schedule-post">
-        <h1>Schedule to social media.</h1>
-        <img src="images/illustration-schedule-posts.webp" alt="schedule-post">
-        <p>Optimize post timings to publish content at the perfect time for your audience.</p>
-      </div>
-    </div>
+    <div class="row "> 
 
-    <div class="card">
-      <div class="multiple-platforms">
-        <img src="images/illustration-multiple-platforms.webp" alt="illustration-multiple-platforms">
-        <h1>Manage multiple accounts and platforms.</h1>
-      </div>
-    </div>
+      <!--AI-content-->
+      <div class="col-md-2">
 
-    <div class="card">
-      <div class="schedule">
-        <h1>Maintain a consistent posting schedule.</h1>
-        <img src="images/illustration-consistent-schedule.webp" alt="schedule">
+        <div class="card bg-yellow">
+          <h1> Write your content using AI.</h1>
+          <img src="images/illustration-ai-content.webp" alt="content">
+        </div>
       </div>
-    </div>
+<!--growth.-->
+      <div class="col-md-2">
+        <div class="card">
+          <h1>>56% faster audience growth</h1>
+              <img src="images/illustration-audience-growth.webp" alt="growth">
+        </div>
+      </div>
+<!--followers-->
+      <div class="col-md-8 ">
+        <div class="card bg-purple">
+           <span>
+              <img src="images/illustration-grow-followers.webp" alt="followers">
+              <h1>Grow followers with non-stop content.</h1>
+            </span>
+        </div>
+      </div>
 
-    <div class="card">
-      <div class="content">
-        <h1> Write your content using AI.</h1>
-        <img src="images/illustration-ai-content.webp" alt="content">
-      </div>
-    </div>
 
-    <div class="card">
-      <div class="growth">
-        <h1>>56% faster audience growth</h1>
-        <img src="images/illustration-audience-growth.webp" alt="growth">
-      </div>
-    </div>
-
-    <div>
-      <div class="followers">
-        <span>
-        <img src="images/illustration-grow-followers.webp" alt="followers">
-        <h1>Grow followers with non-stop content.</h1>
-      </span>
-      </div>
-      
     </div>
   </div>
   
-
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Dhanashree</a>.
-  </div>    
-  </main>
-  
 </body>
 </html>
+
+
