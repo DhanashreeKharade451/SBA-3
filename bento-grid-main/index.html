@@ -5,38 +5,139 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
   
   <title>Frontend Mentor | Bento grid</title>
 
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
   <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+    /* .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); } */
+
+    body{
+       font-family: 'DM-Sans', sans-serif;
+       background-color: hsl(0, 0%, 100%);
+       color: hsl(0, 0%, 7%);
+       font-size: 18px ;
+    }
+
+    .card{
+      border-radius: 1.2rem;
+      padding: 2rem;
+      border: solid rgb(172, 32, 32);   
+    }
+
+    .Create-post{
+      background-color:hsl(31, 66%, 93%); ;
+    }
+
+    .five-stars{
+      background-color: hsl(256, 67%, 59%);;
+    }
+
+    .schedule-post{
+      background-color: hsl(254, 88%, 90%);;
+    }
+
+    .multiple-platforms{
+      background-color: hsl(0, 0%, 100%);;
+    }
+
+    .schedule{
+      background-color: hsl(39, 100%, 71%);;
+    }
+
+    .content{
+      background-color: hsl(39, 100%, 71%);
+    }
+
+    .growth{
+      background-color: hsl(0, 0%, 100%);
+
+    }
+
+    .followers{
+        background-color: hsl(256, 67%, 59%);
+    }
+    
+
+  </style> 
 </head>
 <body>
+  <main>
+    <div class="container">
 
-  Social Media 10x Faster with AI
-  Over 4,000 5-star reviews
+      <!--create and schedule-->
+    <div class="card ">
+      <div class="Create-post ;">
+          <h1>Create and schedule content quicker.</h1>
+          <img src="images/illustration-create-post.webp" alt="image">
+      </div>
+    </div>
 
-  Manage multiple accounts and platforms.
+    <div class="card ">
+      <div class="five-stars">
+        <h1>Social Media 10x Faster with AI</h1>
+        <img src="images/illustration-five-stars.webp" alt="illustration-five-stars">
+        <p>Over 4,000 5-star reviews</p>
+      </div>
+    </div>
 
-  Maintain a consistent posting schedule.
+    <div class="card">
+      <div class="schedule-post">
+        <h1>Schedule to social media.</h1>
+        <img src="images/illustration-schedule-posts.webp" alt="schedule-post">
+        <p>Optimize post timings to publish content at the perfect time for your audience.</p>
+      </div>
+    </div>
 
-  Schedule to social media.
-  Optimize post timings to publish content at the perfect time for your audience.
+    <div class="card">
+      <div class="multiple-platforms">
+        <img src="images/illustration-multiple-platforms.webp" alt="illustration-multiple-platforms">
+        <h1>Manage multiple accounts and platforms.</h1>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="schedule">
+        <h1>Maintain a consistent posting schedule.</h1>
+        <img src="images/illustration-consistent-schedule.webp" alt="schedule">
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="content">
+        <h1> Write your content using AI.</h1>
+        <img src="images/illustration-ai-content.webp" alt="content">
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="growth">
+        <h1>>56% faster audience growth</h1>
+        <img src="images/illustration-audience-growth.webp" alt="growth">
+      </div>
+    </div>
+
+    <div>
+      <div class="followers">
+        <span>
+        <img src="images/illustration-grow-followers.webp" alt="followers">
+        <h1>Grow followers with non-stop content.</h1>
+      </span>
+      </div>
+      
+    </div>
+  </div>
   
-  Grow followers with non-stop content.
 
-  >56% faster audience growth
-  
-  Create and schedule content quicker.
-
-  Write your content using AI.
   
   <div class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
+    Coded by <a href="#">Dhanashree</a>.
+  </div>    
+  </main>
+  
 </body>
 </html>
