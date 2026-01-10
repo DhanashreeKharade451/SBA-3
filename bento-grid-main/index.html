@@ -34,18 +34,12 @@
        font-family: 'DM-Sans', sans-serif;
        background-color: hsl(0, 0%, 100%);
        color: hsl(0, 0%, 7%);
-       font-size: 18px ;
+       align-items: center;
+     
       
     }
 
-    .card{
-      border-radius: 20px;
-      padding: 2rem;
-      height: 100%;
-    }
-
-
-
+    
     .bg-purple{
       background-color: var(--purple-500) ;
       color: white;
@@ -62,9 +56,30 @@
       background-color: var(--yellow-100);
     }
 
+    .card{
+      border-radius: 20px;
+      padding: 20px;
+      margin: 20px;
+      height: 100%;
+      width: 100%;
+    
+      
+    }
+
+    .card-text{
+        font-size: 20px;
+    }
+
+
     h1,h2 {
       font-weight: 500;
     }
+
+    .card-text{
+
+        
+    }
+
 
     
 
@@ -73,91 +88,89 @@
   </style> 
 </head>
 <body>
-  
-  <div class="container py-5">
 
-    <div class="row">
-         <!--create-post-->
-      <div class="col-md-2">
-        <div class="card bg-yellow-light">
-           <h1>Create and schedule content <span>quicker.</span></h1>
-            <img src="images/illustration-create-post.webp" alt="image" class="card-img-center">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="row">
+                    <div class="card bg-yellow-light">
+                        <h1>Create and schedule content <span>quicker.</span></h1>
+                        <img src="images/illustration-create-post.webp" alt="image" class="card-img-center">
+                     </div>
+                </div>
+
+                <div class="row">
+                    <div class="card bg-yellow">
+                        <h1> Write your content using AI.</h1>
+                        <img src="images/illustration-ai-content.webp" alt="content" class="card-img-center">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <div class="row">
+                    <div class="col-md-8">
+                        <div class="row">
+                           <div class="card bg-purple text-center">
+                                <h1 class="card-title">Social Media 10x Faster with AI</h1>
+                                <img src="images/illustration-five-stars.webp" alt="illustration-five-stars" class="card-img-center ">
+                                <p>Over 4,000 5-star reviews</p>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="card" style="width: 18 rem;">
+                                    <img src="images/illustration-multiple-platforms.webp" alt="illustration-multiple-platforms" class="card-img-top">
+                                    <p class="card-text ">Manage multiple accounts and platforms.</p>
+                                </div>
+
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="card bg-yellow">
+                                    <h1>Maintain a consistent posting schedule.</h1>
+                                    <img src="images/illustration-consistent-schedule.webp" alt="schedule">
+                                </div>
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card bg-purple-light">
+                            <h1>Schedule to social media.</h1>
+                            <img src="images/illustration-schedule-posts.webp" alt="schedule-post" >
+                            <p>Optimize post timings to publish content at the perfect time for your audience.</p>
+                        </div>
+
+                    </div>
+
+                </div>           
+                
+                <div class="row">
+                    <div class="col-md-4">
+                         <div class="card">
+                            <h1>>56% faster audience growth</h1>
+                            <img src="images/illustration-audience-growth.webp" alt="growth">
+                        </div>
+                    </div>
+
+                    <div class="col-md-8">
+                        <div class="card bg-purple">
+                        <span>
+                            <img src="images/illustration-grow-followers.webp" alt="followers">
+                            <h1>Grow followers with non-stop content.</h1>
+                        </span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-
-      <!--five-stars-->
-      <div class="col-md-8">
-
-        <div class="card bg-purple text-center">
-            <h1>Social Media 10x Faster with AI</h1>
-          <img src="images/illustration-five-stars.webp" alt="illustration-five-stars">
-          <p>Over 4,000 5-star reviews</p>
-        </div>
-      </div>
-
-      <!--schedule-post-->
-      <div class="col-md-2">
-
-        <div class="card bg-purple-light">
-           <h1>Schedule to social media.</h1>
-          <img src="images/illustration-schedule-posts.webp" alt="schedule-post" >
-          <p>Optimize post timings to publish content at the perfect time for your audience.</p>
-        </div>
-      </div>
-
     </div>
-
-     <!--multiple-platforms-->
-
-    <div class="row">
-        <div class="col-md-4">
-        <div class="card ">
-          <img src="images/illustration-multiple-platforms.webp" alt="illustration-multiple-platforms">
-            <h1>Manage multiple accounts and platforms.</h1>
-        </div>
-      </div>
-
-      <!--schedule-->
-      <div class="col-md-4">
-        <div class="card bg-yellow">
-          <h1>Maintain a consistent posting schedule.</h1>
-           <img src="images/illustration-consistent-schedule.webp" alt="schedule">
-        </div>
-      </div>
-    </div>
-
-       
-
-    <div class="row "> 
-
-      <!--AI-content-->
-      <div class="col-md-2">
-
-        <div class="card bg-yellow">
-          <h1> Write your content using AI.</h1>
-          <img src="images/illustration-ai-content.webp" alt="content">
-        </div>
-      </div>
-<!--growth.-->
-      <div class="col-md-2">
-        <div class="card">
-          <h1>>56% faster audience growth</h1>
-              <img src="images/illustration-audience-growth.webp" alt="growth">
-        </div>
-      </div>
-<!--followers-->
-      <div class="col-md-8 ">
-        <div class="card bg-purple">
-           <span>
-              <img src="images/illustration-grow-followers.webp" alt="followers">
-              <h1>Grow followers with non-stop content.</h1>
-            </span>
-        </div>
-      </div>
-
-
-    </div>
-  </div>
   
 </body>
 </html>
