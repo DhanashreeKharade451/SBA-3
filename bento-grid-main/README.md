@@ -22,19 +22,41 @@ Typography using the DM Sans font (weights 400 and 500)
 
 A base body font size of 18px
 
-Customizations
+Customizations :-
 
-Created reusable utility classes such as .card-ui, .bg-purple, .bg-yellow, etc., to maintain consistency and reduce repetition.
+Created reusable utility classes such as .card, .bg-purple, .bg-yellow, etc., to maintain consistency and reduce repetition.
 
 Used Bootstrap’s spacing and grid utilities to avoid unnecessary custom CSS.
 
-Rounded card corners and padding were adjusted to closely match the visual hierarchy shown in the design.
-
-Buttons and highlighted text (e.g., “10x”) were styled to draw attention while remaining accessible and readable.
+-*******************************************************************************************
 3.Any challenges faced during implementation and how they re addressed.
 
+Layout Alignment Across Screen Sizes
+
+Challenge:
 yes I faced many challenges while writing a code.
-I was 
+Recreating the multi-card and multi grid  layout was hard for me. bootstrap.com helped me to balanced on both mobile and desktop screens without breaking the design flow.
+
+I created A grid structured that was not looking the same as it was image. So I took Guidence from Quinn and tried to recreate my design again.
+
+.********************************************************************************************************************************************
+*********************************************************************************************************************************************
+
+Reflection
+
+Challenges you encountered during the project.
+
+During this project, one of the main challenges was accurately translating the provided design into a responsive layout while strictly following the Frontend Mentor style guide. Ensuring that the card-based layout maintained visual balance across different screen sizes, especially when scaling from mobile to desktop, required careful use of Bootstrap’s grid system. Another challenge was maintaining consistent spacing, typography, and color usage while working within Bootstrap’s default styles.
+
+*********************************************
+Your approach to solving these challenges.
+
+To Addesdd this challenge firsr I created greads and cards then gives it color so that it will be easy to adjust them properly. observed the design and reviewed it carefully . took suggession from career choaches . after that tried to figure out rows and columns .and how the are placed. according to that tried to fix above grids in perticular rows and columns.
+***************************************
+Improvements you would make if given more time.
+
+If given more time, I would improve accuracy ,I missed some style because of lack of time , I would try to figure out small things and check all points I covered or not.
+*****************************************
 
 
 # Frontend Mentor - Bento grid
