@@ -1,3 +1,42 @@
+
+
+1. An overview of the project and the chosen Frontend Mentor challenge.
+
+    I choose Bento grid system because it looks nice like design from real world website, and I wanted to learn something different from it than simple design.
+    It was little complicatd but it taught me a lot  . I revised bootstrap and learn new things in bootstrap while writing HTML and CSS code.
+    The goal of the challenge was to accurately translate a provided design into a functional, responsive webpage while adhering strictly to the given style guide, including colors, typography, and layout constraints.
+ *****************   *******************
+2. A description of your approach and any customizations made.
+   
+   Approach
+
+I used Bootstrap 5 to handle the responsive grid system and layout structure.
+
+The layout was implemented to ensure usability on screens starting from 375px and scaling up to large desktop screens (1440px+).
+
+All styles were derived directly from the provided Frontend Mentor style guide, including:
+
+HSL color values for purple, yellow, black, and white
+
+Typography using the DM Sans font (weights 400 and 500)
+
+A base body font size of 18px
+
+Customizations
+
+Created reusable utility classes such as .card-ui, .bg-purple, .bg-yellow, etc., to maintain consistency and reduce repetition.
+
+Used Bootstrap’s spacing and grid utilities to avoid unnecessary custom CSS.
+
+Rounded card corners and padding were adjusted to closely match the visual hierarchy shown in the design.
+
+Buttons and highlighted text (e.g., “10x”) were styled to draw attention while remaining accessible and readable.
+3.Any challenges faced during implementation and how they re addressed.
+
+yes I faced many challenges while writing a code.
+I was 
+
+
 # Frontend Mentor - Bento grid
 
 ![Design preview for the Bento grid coding challenge](./preview.jpg)
