@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+ 
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+  
+  <title>Frontend Mentor | Bento grid</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    /* .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); } */
+
+    :root {
+      --purple-100: hsl(254, 88%, 90%);
+      --purple-500: hsl(256, 67%, 59%);
+      --yellow-100: hsl(31, 66%, 93%);
+      --yellow-500: hsl(39, 100%, 71%);
+      --black: hsl(0, 0%, 7%);
+      --white: hsl(0, 0%, 100%);
+    }
+
+    body{
+       font-family: 'DM-Sans', sans-serif;
+       background-color: hsl(0, 0%, 100%);
+       color: hsl(0, 0%, 7%);
+       font-size: 18px ;
+      
+    }
+
+    .card{
+      border-radius: 20px;
+      padding: 2rem;
+      height: 100%;
+    }
+
+
+
+    .bg-purple{
+      background-color: var(--purple-500) ;
+      color: white;
+    }
+    .bg-purple-light{
+      background-color:var(--purple-100);
+    }
+
+    .bg-yellow{
+       background-color: var(--yellow-500);
+    }
+
+    .bg-yellow-light{
+      background-color: var(--yellow-100);
+    }
+
+    h1,h2 {
+      font-weight: 500;
+    }
+
+    
+
+
+
+  </style> 
+</head>
+<body>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="row">
+                    <div class="card bg-yellow-light">
+                        <h1>Create and schedule content <span>quicker.</span></h1>
+                        <img src="images/illustration-create-post.webp" alt="image" class="card-img-center">
+                     </div>
+                </div>
+
+                <div class="row">
+                    <div class="card bg-yellow">
+                        <h1> Write your content using AI.</h1>
+                        <img src="images/illustration-ai-content.webp" alt="content">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <div class="row">
+                    <div class="col-md-8">
+
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card bg-purple-light">
+                            <h1>Schedule to social media.</h1>
+                            <img src="images/illustration-schedule-posts.webp" alt="schedule-post" >
+                            <p>Optimize post timings to publish content at the perfect time for your audience.</p>
+                        </div>
+
+                    </div>
+
+                </div>           
+                
+                <div class="row">
+                    <div class="col-md-4">
+                         <div class="card">
+                            <h1>>56% faster audience growth</h1>
+                            <img src="images/illustration-audience-growth.webp" alt="growth">
+                        </div>
+                    </div>
+
+                    <div class="col-md-8">
+                        <div class="card bg-purple">
+                        <span>
+                            <img src="images/illustration-grow-followers.webp" alt="followers">
+                            <h1>Grow followers with non-stop content.</h1>
+                        </span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  
+  <div class="container py-5">
+
+    <div class="row">
+         <!--create-post-->
+      <div class="col-md-2">
+        
+      </div>
+
+      <!--five-stars-->
+      <div class="col-md-8">
+
+        <div class="card bg-purple text-center">
+            <h1>Social Media 10x Faster with AI</h1>
+          <img src="images/illustration-five-stars.webp" alt="illustration-five-stars">
+          <p>Over 4,000 5-star reviews</p>
+        </div>
+      </div>
+
+      <!--schedule-post-->
+      <div class="col-md-2">
+
+        
+      </div>
+
+    </div>
+
+     <!--multiple-platforms-->
+
+    <div class="row">
+        <div class="col-md-4">
+        <div class="card ">
+          <img src="images/illustration-multiple-platforms.webp" alt="illustration-multiple-platforms">
+            <h1>Manage multiple accounts and platforms.</h1>
+        </div>
+      </div>
+
+      <!--schedule-->
+      <div class="col-md-4">
+        <div class="card bg-yellow">
+          <h1>Maintain a consistent posting schedule.</h1>
+           <img src="images/illustration-consistent-schedule.webp" alt="schedule">
+        </div>
+      </div>
+    </div>
+
+       
+
+    <div class="row "> 
+
+      <!--AI-content-->
+      <div class="col-md-2">
+
+        
+      </div>
+<!--growth.-->
+      <div class="col-md-2">
+       
+      </div>
+<!--followers-->
+      <div class="col-md-8 ">
+        
+      </div>
+
+
+    </div>
+  </div>
+  
+</body>
+</html>
+
+
